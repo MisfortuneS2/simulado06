@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="prog.js"defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Calcular valor do vinho em barril e em garrafa</h1>
+    <br>
+    <h2>Cálculo para barril</h2>
+    <label for="altura">Digite a altura do barril</label><br>
+    <input type="Number" id="altura"><br>
+
+    <label for="diMaior">Digite a dimensão maior</label><br>
+    <input type="Number" id="diMaior"><br>
+
+    <label for="diMenor">Digite a dimensão menor</label><br>
+    <input type="Number" id="diMenor"><br><br><hr>
+
+    <h2>Cálculo para garrafa</h2>
+
+    <label for="raio">Digite o raio</label><br>
+    <input type="Number" id="raio"><br>
+
+    <label for="alturaGar">Digite a altura da garrafa</label><br>
+    <input type="Number" id="alturaGar"><br><br>
+
+    <select id="tipo">
+        <option value="barril">Barril</option>
+        <option value="garrafa">Garrafa</option>
+    </select><br>
+
+    <div id="resposta"></div><br>
+    <button onclick="principal()">Calcular</button>
+</body>
+</html>
